@@ -1,5 +1,5 @@
 - 👋 @jasmineplows
-- 🔬 A.I./Data Science @ Medtronic Diabetes
+- 🔬 A.I./Data Science @ MiniMed
 - 💻 Python/R
 - 📫 jasmineplows@gmail.com
 
